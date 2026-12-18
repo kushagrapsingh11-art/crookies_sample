@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crookie Co. — Croissant, meet cookie.</title>
+<meta name="description" content="A small bakery in Greater Noida making laminated pastry, hybrid crookies and very good coffee. Baked at six. Gone by eleven.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="nav" id="nav">
+  <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+    <a href="#menu">Menu</a>
+    <a href="#ritual">Ritual</a>
+    <a href="#words">Good words</a>
+  </nav>
+
+  <a class="brand" href="#top" aria-label="Crookie Co. home">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"><path d="M3 11 12 4l9 7M6 10v10h12V10M10 20v-6h4v6"/></svg>
+    <span>Crookie Co.</span>
+  </a>
+
+  <div class="nav__right">
+    <a class="btn btn--sm" href="#visit">Find us <span aria-hidden="true">↗</span></a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <svg class="hero__lines" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g id="lineArt" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square">
+        <g transform="translate(175 190)">
+          <circle data-line pathLength="1" r="118"/>
+          <circle data-line pathLength="1" r="102"/>
+          <path data-line pathLength="1" d="M-58-44l26-8 8 24-24 10zM18-62l24 6-6 25-24-6zM62 2l24 10-10 22-22-10zM-12 30l26-4 4 24-26 4zM-70 46l22 12-12 20-20-12z"/>
+        </g>
+        <g transform="translate(760 380)">
+          <path data-line pathLength="1" d="M-10-110C90-160 230-130 300-20c-70-30-150-20-215 50C155 110 230 130 300 100 230 210 90 240-10 190c55-60 55-160 0-300z"/>
+          <path data-line pathLength="1" d="M40-95c65-20 145 0 195 60M55-45c60-15 125 5 165 55M75 5c55-10 105 15 135 55M85 60c50 0 85 20 110 45"/>
+          <path data-line pathLength="1" d="M-10-110C45-50 45 50-10 190"/>
+        </g>
+        <g transform="translate(1075 655) scale(.62)">
+          <circle data-line pathLength="1" r="110"/>
+          <path data-line pathLength="1" d="M-50-30l24-8 8 22-24 8zM25-50l22 8-8 22-22-8zM50 25l22 10-10 20-20-10zM-20 35l22-6 6 22-22 6z"/>
+        </g>
+      </g>
+    </svg>
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow">Est. 2021 · Greater Noida</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Croissant,</span></span>
+          <span class="line"><span>meet cookie.</span></span>
+        </h1>
+        <p class="hero__lede">We took a butter-laminated croissant, folded in cookie dough, and baked something that should not exist. Then we did it again every morning at six.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#menu">See the counter <span aria-hidden="true">↓</span></a>
+          <a class="btn btn--outline" href="#ritual">How it's made <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__block" aria-hidden="true"></div>
+        <img class="hero__img" src="assets/crookie-hero.webp" alt="A crookie — croissant folded around cookie dough" width="560" height="560" fetchpriority="high" decoding="async">
+        <p class="hero__caption">Half croissant. Half cookie.<br>Baked at six, gone by eleven.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STRIP ============ -->
+  <div class="strip" aria-hidden="true">
+    <span>Butter before everything</span><b>✳</b><span>Folded 27 times</span><b>✳</b><span>Baked at 6</span><b>✳</b><span>Usually gone by 11</span>
+  </div>
+
+  <!-- ============ INTRO ============ -->
+  <section class="section intro">
+    <p class="section-label">01 / Why we do this</p>
+    <div class="intro__grid">
+      <h2 class="rise"><span>A croissant is architecture.<br>A cookie is a decision.</span></h2>
+      <div class="intro__text">
+        <p class="rise"><span>Someone asked why we put cookie dough inside a croissant. Honestly? Because we wanted both, and lunch was too far away.</span></p>
+        <p class="rise"><span>Everything here is made in small batches, by people who care about the exact shade of golden. If we run out, we run out.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TABBED MENU ============ -->
+  <section class="menu" id="menu">
+    <div class="menu__inner">
+      <p class="section-label section-label--light">02 / The counter</p>
+      <h2 class="menu__title rise"><span>The menu.</span></h2>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Menu categories"></div>
+      <div class="menu__panel">
+        <div class="menu__intro" id="menuIntro"></div>
+        <div class="menu__list" id="menuList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCTS ============ -->
+  <section class="section products" id="favourites">
+    <div class="section-head">
+      <p class="section-label">03 / Today's favourites</p>
+      <h2 class="rise"><span>Today's favourites.</span></h2>
+      <p class="section-note rise"><span>Four things we make every single day. Everything else depends on our mood and the market.</span></p>
+    </div>
+
+    <div class="products__grid">
+      <article class="product rise">
+        <span>
+          <div class="product__media product__media--contain"><img src="assets/crookie-hero.webp" alt="The Crookie" width="560" height="560" loading="lazy" decoding="async"></div>
+          <div class="product__body">
+            <h3>The Crookie</h3>
+            <p>Laminated pastry, cookie dough centre, sea salt on top.</p>
+            <div class="product__foot"><span class="price">₹240</span><a class="btn btn--sm" href="#visit">Order <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </span>
+      </article>
+
+      <article class="product rise">
+        <span>
+          <div class="product__media"><img src="assets/pistachio-croissant.jpg" alt="Pistachio croissant" width="680" height="816" loading="lazy" decoding="async"></div>
+          <div class="product__body">
+            <h3>Pistachio Fold</h3>
+            <p>Sicilian pistachio cream, croissant layers, a little rose.</p>
+            <div class="product__foot"><span class="price">₹280</span><a class="btn btn--sm" href="#visit">Order <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </span>
+      </article>
+
+      <article class="product rise">
+        <span>
+          <div class="product__media"><img src="assets/cold-coffee.jpg" alt="Cold coffee with caramel" width="664" height="864" loading="lazy" decoding="async"></div>
+          <div class="product__body">
+            <h3>Salted Caramel Cold Brew</h3>
+            <p>Eighteen hours in the dark, caramel made in-house, flaky salt.</p>
+            <div class="product__foot"><span class="price">₹220</span><a class="btn btn--sm" href="#visit">Order <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </span>
+      </article>
+
+      <article class="product rise">
+        <span>
+          <div class="product__media"><img src="assets/choco-chip-cookie.jpg" alt="Chocolate chip cookie" width="664" height="796" loading="lazy" decoding="async"></div>
+          <div class="product__body">
+            <h3>Brown Butter Cookie</h3>
+            <p>Nutty butter, dark chocolate, a crackly top and a soft middle.</p>
+            <div class="product__foot"><span class="price">₹160</span><a class="btn btn--sm" href="#visit">Order <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ DARK FEATURE / RITUAL ============ -->
+  <section class="feature" id="ritual">
+    <div class="feature__inner">
+      <div class="feature__media">
+        <img id="featureImg" src="assets/choco-pista-tin.jpg" alt="A tin of Crookie Co. bakes" width="680" height="868" loading="lazy" decoding="async">
+      </div>
+      <div class="feature__copy">
+        <p class="section-label section-label--light">04 / The ritual</p>
+        <h2 class="rise"><span>Twenty-seven folds.<br>No shortcuts.</span></h2>
+        <p class="feature__lede rise"><span>Butter and dough, dough and butter. Every fold makes a layer. Every layer makes that little shatter when you bite in.</span></p>
+
+        <div class="steps">
+          <div class="step rise"><span><b>01</b><strong>Fold it twenty-seven times.</strong><small>Cold butter, warm hands, a lot of patience.</small></span></div>
+          <div class="step rise"><span><b>02</b><strong>Sleep on it.</strong><small>Shaped croissants rest overnight before the oven.</small></span></div>
+          <div class="step rise"><span><b>03</b><strong>Fill, bake, hand it over.</strong><small>Cookie dough goes in before the final proof.</small></span></div>
+        </div>
+
+        <a class="btn btn--ghost" href="#visit">Come see the oven <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="section words" id="words">
+    <p class="section-label">05 / Good words</p>
+    <h2 class="rise"><span>Said over the counter.</span></h2>
+    <div class="words__grid">
+      <blockquote class="quote rise"><span>“Came for one, left with a box of six. No regrets, only crumbs.”</span><footer><b>Riya M.</b><small>Regular · 7:12am</small></footer></blockquote>
+      <blockquote class="quote rise"><span>“The crookie should be illegal. Please don't tell the authorities.”</span><footer><b>Arjun K.</b><small>Second visit</small></footer></blockquote>
+      <blockquote class="quote rise"><span>“I don't even like croissants. I like this croissant. That's the whole review.”</span><footer><b>Neha S.</b><small>Converted</small></footer></blockquote>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section class="section visit" id="visit">
+    <p class="section-label">06 / Find us</p>
+    <h2 class="rise"><span>Come hungry.</span></h2>
+    <div class="visit__grid">
+      <div class="visit__info">
+        <div class="info-row rise"><span><b>Where</b><strong>Shop 4, Block B<br>Sector 18, Greater Noida</strong></span></div>
+        <div class="info-row rise"><span><b>When</b><strong>Tue – Sun · 6:00am – 4:00pm<br>Monday · we rest</strong></span></div>
+        <div class="info-row rise"><span><b>Hello</b><strong>hello@crookieco.in<br>+91 98100 00000</strong></span></div>
+        <a class="btn" href="https://maps.google.com/?q=Greater+Noida" target="_blank" rel="noopener">Open in maps <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="map rise" role="img" aria-label="Illustrated map showing the bakery near the metro station">
+        <svg viewBox="0 0 420 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><pattern id="mapGrid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#464545" stroke-opacity=".25" stroke-width="1"/></pattern></defs>
+          <rect width="420" height="260" fill="url(#mapGrid)"/>
+          <path d="M-20 190C60 190 70 120 150 120S240 180 300 120 380 70 440 80" fill="none" stroke="#464545" stroke-opacity=".22" stroke-width="26"/>
+          <path d="M40 -20C40 80 110 90 110 170S180 250 180 280" fill="none" stroke="#464545" stroke-opacity=".18" stroke-width="18"/>
+          <path class="route" d="M60 218C110 218 120 150 170 145S250 170 292 108" fill="none" stroke="#321e1e" stroke-width="3" stroke-linecap="square" stroke-dasharray="6 9"/>
+          <rect x="56" y="214" width="8" height="8" fill="#321e1e"/>
+          <g class="map-pin"><rect x="284" y="100" width="16" height="16" fill="#321e1e"/></g>
+          <text x="292" y="150" text-anchor="middle" fill="#321e1e" font-size="12" letter-spacing="2">YOU'RE HERE-ISH</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__links">
+    <a href="#menu">Menu</a><a href="#ritual">Ritual</a><a href="#words">Good words</a><a href="#visit">Visit</a><a href="mailto:hello@crookieco.in">Email</a>
+  </div>
+  <div class="footer__word" aria-hidden="true">CROOKIE CO.</div>
+  <div class="footer__base"><span>© 2026 Crookie Co.</span><span>Small batches. Big butter.</span></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
