@@ -62,6 +62,19 @@
     rises.forEach((el, i) => { el.style.setProperty('--d', i % 4); io.observe(el); });
   } else rises.forEach((el) => el.classList.add('in'));
 
+  /* gallery: uncover photos like a tray being set down */
+  const galleryItems = $$('.gallery__item');
+  if (galleryItems.length) {
+    if ('IntersectionObserver' in window && !RM) {
+      const galleryIO = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) { entry.target.classList.add('is-in'); galleryIO.unobserve(entry.target); }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -4% 0px' });
+      galleryItems.forEach((el) => galleryIO.observe(el));
+    } else galleryItems.forEach((el) => el.classList.add('is-in'));
+  }
+
   /* tabbed counter */
   const tabs = $('#tabs');
   const menuIntro = $('#menuIntro');
